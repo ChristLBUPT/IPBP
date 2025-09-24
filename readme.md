@@ -24,6 +24,16 @@ The implementation of IPBP is in `explaination.ipynb`. However, considering your
 
 After running the baselines and getting the matrix replacements for MI, run the `explainaiton.ipynb`, set `LOAD_BASELINES=True` (with other parameters as defaults), modify the paths in cell `#papermill_description=LOAD_BASELINES` to make them consistent with your saved baseline matrices. Set the `INFER_MODE` environ and run the notebook until cell with `#papermill_description=INFERENCE_BY_ATTN_FEATURES`.
 
+## To run analysis in Section 4.5 (Further analysis) and Appendix A/B.
+
+`conclusion.ipynb` includes the code to varify the following conclusions: 
+
+1. Left/right dependency label proportion (Section 4.5)
+2. Average height/MI-weighted layer index correlation calculation (Section 4.5)
+3. Joint density visualization (Appendix A)
+
+For token rank calculation, please run `python tokenrank_calculation.py -m <path_to_llm_checkpoint> -d <path_to_conll_data_file>`.
+
 ## Finally
 
 It is such a hurry that I anonymize my code. If you try to run it and there are any unrunnable issues (including if there're files that I missed to put in this repo), please let me know through reviewer comments or something else, and I'll check it out or update the repo.
