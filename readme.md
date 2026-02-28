@@ -36,4 +36,4 @@ For token rank calculation, please run `python tokenrank_calculation.py -m <path
 
 ## Finally
 
-It is such a hurry that I anonymize my code. If you try to run it and there are any unrunnable issues (including if there're files that I missed to put in this repo), please let me know through reviewer comments or something else, and I'll check it out or update the repo.
+This repository is currently the same as the anonymized version (https://anonymous.4open.science/r/IPBP-99F1) during this paper's reviewing process. The implementations of Many of the experiments I added during the rebuttal phase are not integrated into it yet. So if you meet any problems regarding running the code or missing some functionalities, do remind me by sending an email to `hongxu001@e.ntu.edu.sg` (preferred) or leaving a github issue. I'll handle ASAP.
